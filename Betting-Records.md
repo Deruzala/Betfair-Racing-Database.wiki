@@ -17,3 +17,5 @@
   - marketType
 
 ***
+
+`dbo.Records` Joins `dbo.RaceCard` to display race information alongside bet records [Records-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Records-Join.sql)
