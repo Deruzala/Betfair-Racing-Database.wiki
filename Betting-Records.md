@@ -19,5 +19,6 @@
 #
 
 
-`dbo.Records` Joins `dbo.RaceCard` to display race information alongside bet records [Records-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Records-Join.sql)
-***
+`dbo.Records` Joins `dbo.RaceCard` to display race information alongside bet records 
+
+RaceCard and Records sample: [Records-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Records-Join.sql)
