@@ -21,7 +21,7 @@ The [Table-Data-Deployment](https://github.com/Deruzala/Betfair-Racing-Database/
 
 [fn_ConvertStonesAndPoundsStringToKgs](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/fn_ConvertStonesAndPoundsStringToKgs.sql)
 
-- Converts winningDistanceL string to meters
+- Converts winningDistanceLengths string to meters
 
 [fn_WinningDistanceStringToMeters](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/fn_WinningDistanceStringToMeters.sql)
 ***
