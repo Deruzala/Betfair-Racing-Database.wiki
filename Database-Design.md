@@ -10,7 +10,7 @@ Schedule information inserted to the `RaceCard` table may be assigned and record
 
 Some tables include insert procedures [dbo.distance](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Tables/distance.sql) converts the race distance string and stores as meters and furlongs
 
-[Scalar-valued-Functions](https://github.com/Deruzala/Betfair-Racing-Databse/wiki/Scalar-valued-Functions) are a common feature
+[Scalar-valued-Functions](https://github.com/Deruzala/Betfair-Racing-Database/wiki/Scripts-and-Functions) are a common feature
 
 Joining RaceCard and dependants table example with features: [RaceCard-view](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/RaceCard-view.sql)
 ***
