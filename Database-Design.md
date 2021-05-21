@@ -12,7 +12,7 @@ Some tables include insert procedures [dbo.distance](https://github.com/Deruzala
 
 [Scalar-valued-Functions](https://github.com/Deruzala/Betfair-Racing-Databse/wiki/Scalar-valued-Functions) are a common feature
 
-Joining RaceCard and dependants table example with features: [RaceCard-view](https://github.com/Deruzala/Betfair-Racing-Databse/blob/master/HorseRacing/dbo/Views/RaceCard-view.sql)
+Joining RaceCard and dependants table example with features: [RaceCard-view](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/RaceCard-view.sql)
 ***
 `RaceCard` is depended on by other tables for schedule information
 #
