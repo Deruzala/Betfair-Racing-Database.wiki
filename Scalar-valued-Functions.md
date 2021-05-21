@@ -1,20 +1,22 @@
-### A list of Sacalar-valued-functions
+### A list of Scalar-valued-functions
+
+
 ***
 - Converts column Distance string to meters and furlongs
 
-[fn_ConvertDistanceStringToMeters](https://github.com/Deruzala/HorseRacing/blob/master/HorseRacing/fn_ConvertDistanceStringToMeters.sql)
+[fn_ConvertDistanceStringToMeters](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/fn_ConvertDistanceStringToMeters.sql)
 ***
 - Calculates the average tick drop between BFSP & IPmin prices
 
-[fn_GetAvgTickDrop](https://github.com/Deruzala/HorseRacing/blob/master/HorseRacing/fn_GetAvgTickDrop.sql)
+[fn_GetAvgTickDrop](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/fn_GetAvgTickDrop.sql)
 ***
-- Converts column carriedWeight string to KGs
+- Converts Weight string to KGs
 
-[fn_ConvertStonesAndPoundsStringToKgs](https://github.com/Deruzala/HorseRacing/blob/master/HorseRacing/fn_ConvertStonesAndPoundsStringToKgs.sql)
+[fn_ConvertStonesAndPoundsStringToKgs](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/fn_ConvertStonesAndPoundsStringToKgs.sql)
 
 ***
 - Converts column winningDistanceL string to meters
 
-[fn_WinningDistanceStringToMeters](https://github.com/Deruzala/HorseRacing/blob/master/HorseRacing/fn_WinningDistanceStringToMeters.sql)
+[fn_WinningDistanceStringToMeters](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/fn_WinningDistanceStringToMeters.sql)
 ***
 
