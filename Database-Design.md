@@ -8,11 +8,11 @@ The database is comprised of a single reference table for schedule information
 #
 Schedule information inserted to the `RaceCard` table may be assigned and recorded as an `ID` value instead of its `Name`. Storing recurring data this way increases query speed, strengthens data integrity whilst reducing storage capacity and redundancy across the dataset. The assigned `ID` is indexed against a `Name` within a dependant table.
 
-Some tables include insert procedures. [dbo.distance](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Tables/distance.sql) converts the race distance string and stores as meters and furlongs
+Some tables include insert procedures [dbo.distance](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Tables/distance.sql) converts the race distance string and stores as meters and furlongs
 
 [Scalar-valued-Functions](https://github.com/Deruzala/Betfair-Racing-Databse/wiki/Scalar-valued-Functions) are a common feature
 
-RaceCard and Depedants example with features: [RaceCard-view](https://github.com/Deruzala/Betfair-Racing-Databse/blob/master/HorseRacing/dbo/Views/RaceCard-view.sql)
+Joining RaceCard and dependants table example with features: [RaceCard-view](https://github.com/Deruzala/Betfair-Racing-Databse/blob/master/HorseRacing/dbo/Views/RaceCard-view.sql)
 ***
 `RaceCard` is depended on by other tables for schedule information
 #
