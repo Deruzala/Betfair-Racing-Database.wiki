@@ -14,7 +14,7 @@ Conversion of data elements
 
 ***
 
-## Various Betfair api libraries
+## Betfair api libraries
 
   * [C#](https://github.com/joelpob/betfairng)
 
