@@ -4,7 +4,7 @@ Documentation for database framework, design and relationships
 
 [Database Design](https://github.com/Deruzala/Betfair-Racing-Database/wiki/Database-Design)
 
-Documentation for Betting Records relationship to historic database
+Betting Records relationship to historic database
 
 [Betting Records](https://github.com/Deruzala/Betfair-Racing-Database/wiki/Betting-Records)
 
