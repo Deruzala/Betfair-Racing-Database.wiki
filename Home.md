@@ -8,7 +8,7 @@ Betting Records relationship to historic database
 
 [Betting Records](https://github.com/Deruzala/Betfair-Racing-Database/wiki/Betting-Records)
 
-Conversion of data elements
+Populating tables and converting data elements
 
 [Scripts and Functions](https://github.com/Deruzala/Betfair-Racing-Database/wiki/Scripts-and-Functions)
 
