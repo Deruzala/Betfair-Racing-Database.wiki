@@ -2,7 +2,7 @@
 
 The database is comprised of a single reference table for schedule information 
 #
-- [**RaceCard**](https://github.com/Deruzala/Betfair-Racing-Database/blob/master/HorseRacing/dbo/Tables/RaceCard.sql)
+- [**RaceCard**](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Tables/RaceCard.sql)
   - course
   - horse
 #
@@ -21,12 +21,12 @@ RaceCard and Depedants example with features: [RaceCard-view](https://github.com
   - OtherPlace
   - Records
 #
-[dbo.PlacePrice](https://github.com/Deruzala/HorseRacing/blob/master/HorseRacing/dbo/Tables/PlacePrice.sql) and [dbo.OtherPlace](https://github.com/Deruzala/HorseRacing/blob/master/HorseRacing/dbo/Tables/OtherPlace.sql) record price information by respective market
+[dbo.PlacePrice](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Tables/PlacePrice.sql) and [dbo.OtherPlace](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Tables/OtherPlace.sql) record price information by respective market
 
-[dbo.Records](https://github.com/Deruzala/HorseRacing/blob/master/HorseRacing/dbo/Tables/Records.sql) stores betting outcome records
+[dbo.Records](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Tables/Records.sql) stores betting outcome records
 
 These are dependant on `dbo.RaceCard` for schedule information against different market prices or bet outcomes
 
-RaceCard and PlacePrice sample: [Place-Join](https://github.com/Deruzala/HorseRacing/blob/master/HorseRacing/dbo/Views/Place-Join.sql)
+RaceCard and PlacePrice sample: [Place-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Place-Join.sql)
 
 ***
