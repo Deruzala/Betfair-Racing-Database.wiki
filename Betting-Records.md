@@ -1,4 +1,4 @@
-[Records](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Tables/Records.sql) is a smaller table cluster to record performance and outcome of bets placed
+[Records](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Tables/Records.sql) is a smaller table cluster to record the outcome of bets placed
 
 `Records` depends on the `RaceCard` table for schedule information
 #
@@ -17,6 +17,4 @@
 #
 
 
-`dbo.Records` Joins `dbo.RaceCard` to display race information alongside bet records 
-
-RaceCard and Records sample: [Records-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Records-Join.sql)
+`dbo.Records` Joins `dbo.RaceCard` > [Records-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Records-Join.sql)
