@@ -9,7 +9,7 @@ The [Table-Data-Deployment](https://github.com/Deruzala/Betfair-Racing-Database/
 
 > ### Scalar-valued-functions
 
-- Converts column Distance string to meters and furlongs
+- Converts Distance string to meters and furlongs
 
 [fn_ConvertDistanceStringToMeters](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/fn_ConvertDistanceStringToMeters.sql)
 
@@ -21,7 +21,7 @@ The [Table-Data-Deployment](https://github.com/Deruzala/Betfair-Racing-Database/
 
 [fn_ConvertStonesAndPoundsStringToKgs](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/fn_ConvertStonesAndPoundsStringToKgs.sql)
 
-- Converts column winningDistanceL string to meters
+- Converts winningDistanceL string to meters
 
 [fn_WinningDistanceStringToMeters](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/fn_WinningDistanceStringToMeters.sql)
 ***
