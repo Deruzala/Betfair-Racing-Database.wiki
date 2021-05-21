@@ -10,7 +10,7 @@ Schedule information inserted to the `RaceCard` table may be assigned and record
 
 [Scalar-valued-Functions](https://github.com/Deruzala/Betfair-Racing-Database/wiki/Scripts-and-Functions) support unit conversions and price statistics
 
-Example of a join on RaceCard and dependant tables: [RaceCard-view](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/RaceCard-view.sql)
+RaceCard joins dependant tables >  [RaceCard-view](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/RaceCard-view.sql)
 ***
 `RaceCard` is depended on by other tables for schedule information
 #
@@ -25,8 +25,8 @@ Example of a join on RaceCard and dependant tables: [RaceCard-view](https://gith
 
 These are dependant on `dbo.RaceCard` for schedule information
 
-RaceCard and PlacePrice sample: [Place-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Place-Join.sql)
+RaceCard joins PlacePrice >  [Place-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Place-Join.sql)
 
-RaceCard and Records sample: [Records-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Records-Join.sql)
+RaceCard joins Records >  [Records-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Records-Join.sql)
 
 See [Betting Records](https://github.com/Deruzala/Betfair-Racing-Database/wiki/Betting-Records)
