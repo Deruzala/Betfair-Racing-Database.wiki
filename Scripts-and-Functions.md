@@ -1,13 +1,14 @@
 ***
-> ### Scripts
+### Scripts
 
 
 
-The [Table-Data-Deployment](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/Scripts/TableData.PostDeployment.sql) script populates `dbo.RaceCard` dependant tables
+The script [Table-Data-Deployment](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/Scripts/TableData.PostDeployment.sql) populates dependant tables
+
+Triggers in [dbo.distance](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Tables/distance.sql) table convert the Betfair distance string to meters and furlongs
+
 ***
-
-
-> ### Scalar-valued-functions
+### Scalar-valued-functions
 
 - Converts Distance string to meters
 
