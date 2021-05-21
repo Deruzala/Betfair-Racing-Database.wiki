@@ -14,7 +14,7 @@ Populating tables and converting data elements
 
 ***
 
-## Popular Betfair api libraries
+## Betfair api libraries
 
   * [C#](https://github.com/joelpob/betfairng)
 
