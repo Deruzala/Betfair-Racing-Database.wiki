@@ -29,4 +29,4 @@ These are dependant on `dbo.RaceCard` for schedule information against different
 
 RaceCard and PlacePrice sample: [Place-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Place-Join.sql)
 
-***
+RaceCard and Records sample: [Records-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Records-Join.sql)
