@@ -1,4 +1,4 @@
-## SQLS database
+## A Betfair Horse Racing Database for SQL Server 
 
 Documentation for database framework, design and relationships
 
@@ -10,7 +10,7 @@ Documentation for Betting Records relationship to historic database
 
 Conversion of data elements
 
-[Scalar-valued-Functions](https://github.com/Deruzala/Betfair-Racing-Database/wiki/Scalar-valued-Functions)
+[Scripts and Functions](https://github.com/Deruzala/Betfair-Racing-Database/wiki/Scripts-and-Functions)
 
 ***
 
