@@ -18,5 +18,5 @@
 
 ***
 
-`dbo.Records` Joins `dbo.RaceCard` > [Records-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Records-Join.sql)
+`dbo.Records` Joins `dbo.RaceCard` > [Join_Records](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Join_Records.sql)
 #
