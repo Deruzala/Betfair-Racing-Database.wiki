@@ -10,7 +10,7 @@ Schedule information inserted to the `RaceCard` table may be assigned and record
 
 [Scalar-valued-Functions](https://github.com/Deruzala/Betfair-Racing-Database/wiki/Scripts-and-Functions) support unit conversions and price statistics
 
-RaceCard joins dependant tables >  [RaceCard-view](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/RaceCard-view.sql)
+RaceCard joins dependant tables >  [Join_RaceCard](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Join_RaceCard.sql)
 ***
 `RaceCard` is depended on by other tables for schedule information
 #
