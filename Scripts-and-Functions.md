@@ -19,7 +19,7 @@ Calculates the average tick drop between BFSP & IPmin prices
 
 Converts Weight string to KGs
 
-[https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/functions/fn_ConvertStringStonesAndPoundsToKGs.sql)
+[fn_ConvertStringStonesAndPoundsToKGs](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/functions/fn_ConvertStringStonesAndPoundsToKGs.sql)
 #
 Converts winningDistanceLengths string to meters
 
