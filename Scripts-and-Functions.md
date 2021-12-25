@@ -14,7 +14,7 @@ Converts Distance string to meters
 #
 Calculates the average tick drop between BFSP & IPmin prices
 
-[fn_GetAvgTickDrop](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/fn_GetAvgTickDrop.sql)
+[fn_TickDropAvg](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/functions/fn_TickDropAvg.sql)
 #
 
 Converts Weight string to KGs
