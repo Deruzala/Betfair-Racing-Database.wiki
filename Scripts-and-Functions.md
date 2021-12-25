@@ -23,5 +23,5 @@ Converts Weight string to KGs
 #
 Converts winningDistanceLengths string to meters
 
-[fn_WinningDistanceStringToMeters](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/fn_WinningDistanceStringToMeters.sql)
+[fn_WinningDistanceStringToMeters](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/functions/fn_ConvertStringWinningDistanceToMeters.sql)
 #
