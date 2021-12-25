@@ -25,8 +25,8 @@ RaceCard joins dependant tables >  [Join_RaceCard](https://github.com/Deruzala/B
 
 These are dependant on `dbo.RaceCard` for schedule information
 
-RaceCard joins PlacePrice >  [Place-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Place-Join.sql)
+RaceCard joins PlacePrice >  [Join_PlacePrice](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Join_PlacePrice.sql)
 
-RaceCard joins Records >  [Records-Join](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Records-Join.sql)
+RaceCard joins Records >  [Join_Records](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/dbo/Views/Join_Records.sql)
 
 See [Betting Records](https://github.com/Deruzala/Betfair-Racing-Database/wiki/Betting-Records)
