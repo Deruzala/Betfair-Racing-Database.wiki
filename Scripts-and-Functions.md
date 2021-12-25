@@ -10,7 +10,7 @@
 
 Converts Distance string to meters
 
-[https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/functions/fn_ConvertStringWinningDistanceToMeters.sql)
+[fn_ConvertStringWinningDistanceToMeters](https://github.com/Deruzala/Betfair-Racing-Database/blob/main/HorseRacing/functions/fn_ConvertStringWinningDistanceToMeters.sql)
 #
 Calculates the average tick drop between BFSP & IPmin prices
 
